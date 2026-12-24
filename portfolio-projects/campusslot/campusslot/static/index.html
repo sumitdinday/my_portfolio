@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="CampusSlot demo: campus event reservations with fair FIFO waitlists.">
+  <title>CampusSlot — Campus events, sorted.</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#events" aria-label="CampusSlot home">
+        <span class="brand-logo" aria-hidden="true">▦</span>
+        <span>Campus<span class="brand-highlight">Slot</span><small>EVENTS PLATFORM</small></span>
+      </a>
+      <p class="nav-caption">WORKSPACE</p>
+      <nav aria-label="Main navigation">
+        <button class="nav-item active" data-view="events"><span aria-hidden="true">◈</span> Discover events</button>
+        <button class="nav-item" data-view="reservations"><span aria-hidden="true">▤</span> My reservations</button>
+        <button class="nav-item" data-view="admin"><span aria-hidden="true">▥</span> Organizer dashboard</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="demo-tag"><span class="dot"></span> Interactive demo</div>
+        <p>Switch demo students to explore live queue movement. All data is synthetic.</p>
+        <a href="/docs" target="_blank" rel="noopener">API documentation ↗</a>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div><span class="eyebrow">YOUR CAMPUS / YOUR TIME</span><h1 id="page-title">Discover events</h1></div>
+        <label class="identity"><span>Demo student</span><select id="student-select" aria-label="Demo student"></select></label>
+      </header>
+      <div id="status" role="status" aria-live="polite" class="toast" hidden></div>
+      <div id="view" aria-live="polite"><div class="loading">Loading your campus…</div></div>
+      <footer>CampusSlot · A full-stack portfolio demonstration · No registration, payment or personal data required.</footer>
+    </main>
+  </div>
+</body>
+</html>

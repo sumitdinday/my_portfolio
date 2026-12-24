@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sumit Dinday | Software Projects</title>
+<style>
+:root{color-scheme:light;--ink:#142336;--muted:#495c6b;--accent:#16616e;--line:#d8e2e5;--paper:#f4f8f8;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+a{color:var(--accent);text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}a:hover{text-decoration:underline}
+header,main,footer{max-width:1050px;margin:auto;padding:0 24px}header{display:flex;justify-content:space-between;align-items:center;padding-top:24px;font-size:.95rem;font-weight:600}
+.hero{padding:61px 0 34px;max-width:800px}.eyebrow{color:var(--accent);font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem}
+h1{font-size:clamp(2.1rem,6vw,3.65rem);letter-spacing:-.045em;line-height:1.07;margin:12px 0}p{margin:9px 0;max-width:680px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:18px;padding-bottom:40px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:25px;display:flex;flex-direction:column;min-height:305px;box-shadow:0 3px 15px #14233609}
+.card h2{font-size:1.35rem;letter-spacing:-.025em;margin:8px 0}.badge{font-size:.73rem;font-weight:700;text-transform:uppercase;color:var(--accent);letter-spacing:.07em}.stack{font-size:.84rem;font-weight:650;color:var(--accent)}
+.card ul{padding-left:19px;margin:12px 0 22px;color:var(--muted);font-size:.92rem}.card li+li{margin-top:5px}.links{display:flex;align-items:center;gap:12px;margin-top:auto;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--accent);border-radius:8px;color:white;font-size:.88rem;font-weight:700;padding:9px 13px}.secondary{font-size:.88rem;font-weight:650}footer{border-top:1px solid var(--line);padding-block:22px;color:var(--muted);font-size:.85rem}
+@media(max-width:350px){header,main,footer{padding-inline:16px}.grid{grid-template-columns:1fr}.card{padding:20px}}
+</style>
+</head>
+<body><header><a href="../index.html">← Sumit's portfolio</a><a href="https://github.com/sumitdinday">GitHub ↗</a></header>
+<main><section class="hero"><div class="eyebrow">Selected software projects</div><h1>From an interface to a working backend.</h1><p>Computer science student, expected graduation 2028. Projects focused on web applications, APIs, data consistency and practical product workflows.</p></section>
+<section class="grid" aria-label="Projects">
+<article class="card"><span class="badge">Full-stack app</span><h2>AI Habit Tracker</h2><div class="stack">Next.js • FastAPI • MongoDB</div><p>Turns plain-English habit entries into structured logs and weekly insights.</p><ul><li>JWT authentication and 5+ REST endpoints</li><li>Editable habit records and seven-day averages</li><li>Backend deployed on Railway</li></ul><div class="links"><a class="btn" href="https://github.com/sumitdinday/ai-habit-tracker">Source code ↗</a></div></article>
+<article class="card"><span class="badge">AI-assisted portfolio prototype</span><h2>IssueFlow</h2><div class="stack">FastAPI • SQLite • JavaScript</div><p>Issue-tracking workspace with a searchable, filterable workflow and activity dashboard.</p><ul><li>Ticket lifecycle and field-level audit history</li><li>Optimistic version checks reject stale concurrent updates</li><li>8 passing automated API tests</li></ul><div class="links"><a class="btn" href="https://github.com/sumitdinday/my_portfolio/tree/master/portfolio-projects/issueflow">Source code ↗</a><a class="secondary" href="https://github.com/sumitdinday/my_portfolio/blob/master/portfolio-projects/issueflow/README.md">Run locally</a></div></article>
+<article class="card"><span class="badge">AI-assisted portfolio prototype</span><h2>CampusSlot</h2><div class="stack">FastAPI • SQLite • JavaScript</div><p>Campus workshop reservations with capacity management and a waitlist.</p><ul><li>Search events, reserve and cancel bookings</li><li>Transactional capacity checks and FIFO waitlist promotion</li><li>15 passing tests, including concurrent booking and duplicate requests</li></ul><div class="links"><a class="btn" href="https://github.com/sumitdinday/my_portfolio/tree/master/portfolio-projects/campusslot">Source code ↗</a><a class="secondary" href="https://github.com/sumitdinday/my_portfolio/blob/master/portfolio-projects/campusslot/README.md">Run locally</a></div></article>
+<article class="card"><span class="badge">API reliability prototype</span><h2>API Pulse</h2><div class="stack">FastAPI • SQLite • JavaScript</div><p>API health monitoring and incident tracking, designed for local service testing.</p><ul><li>Scheduled health checks and response latency</li><li>Uptime metrics and incident lifecycle</li><li>12 passing tests, including live HTTP outage and recovery scenarios</li></ul><div class="links"><a class="btn" href="https://github.com/sumitdinday/my_portfolio/tree/master/portfolio-projects/apipulse">Source code ↗</a><a class="secondary" href="https://github.com/sumitdinday/my_portfolio/blob/master/portfolio-projects/apipulse/README.md">Run locally</a></div></article>
+</section></main>
+<footer>Local demo projects include seed data and setup instructions; they are not production deployments. AI-assisted prototypes are learning and review projects with transparent documentation.</footer>
+</body></html>

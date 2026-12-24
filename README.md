@@ -1,6 +1,16 @@
 <h1 align="center">Portfolio Website</h1>
  <a href="https://sumitdinday.github.io/my_portfolio/" target="_blank">Direct link for portfolio web</a>
 
+## Selected software projects
+
+- [Project showcase](https://sumitdinday.github.io/my_portfolio/portfolio-projects/)
+- [AI Habit Tracker](https://github.com/sumitdinday/ai-habit-tracker) — Next.js, FastAPI, MongoDB.
+- [API Pulse](portfolio-projects/apipulse/) — local API reliability monitoring with scheduled checks, uptime, latency and incident history.
+- [IssueFlow](portfolio-projects/issueflow/) — issue-tracking prototype with an audit trail and tested concurrency safeguards.
+- [CampusSlot](portfolio-projects/campusslot/) — reservation prototype with capacity checks and FIFO waitlist promotion.
+
+The three runnable local prototypes include setup guides, automated tests and interview walkthroughs. See [project notes](portfolio-projects/README.md) for limitations and documentation.
+
 ## :checkered_flag: Starting ##
 
 ```bash
