@@ -12,6 +12,6 @@ Three runnable portfolio prototypes, built with AI assistance for hands-on learn
 
 Before interviews, run each application, inspect its API docs, explain its data model and trade-offs, and make an independent extension. Do not claim independently authored work or a commercial deployment.
 
-## Portfolio page
+## Standalone repositories
 
-`index.html` is a prepared showcase page for the existing portfolio repository. Once GitHub write access is available, publish the `portfolio-projects` directory alongside the existing portfolio website and link to `portfolio-projects/index.html` from its navigation. GitHub Pages can host the showcase, not the Python backends. The new project source links become valid after publication.
+The three projects are published as independent repositories: [API Pulse](https://github.com/sumitdinday/api-pulse), [IssueFlow](https://github.com/sumitdinday/issueflow), and [CampusSlot](https://github.com/sumitdinday/campusslot). The source folders here are a portfolio snapshot; use the standalone repositories for project development, test workflows and setup. GitHub Pages can host the showcase page, not the Python backends.
